@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Gift Sunday 👋
 
-<!--
-**giftsunday/giftsunday** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Finance Expert & AI/LLM Evaluation Specialist (RLHF)** — I bring 5+ years of finance
+expertise (financial analysis, valuation, investment research, risk & compliance) into
+AI training, evaluating and improving how large language models reason about financial
+problems.
 
-Here are some ideas to get you started:
+- 🔍 **AI Training & RLHF** — evaluate and rank LLM outputs on financial reasoning,
+  identify hallucinations and regulatory misstatements, design finance benchmark rubrics
+- 💰 **Finance Background** — financial modelling, valuation, cash flow analysis,
+  budgeting & forecasting, credit analysis
+- 🤖 **Automation & AI Agents** — build autonomous AI agents and automation workflows
+  using Python, SQL, REST APIs, n8n, Make, and Zapier
+- ☁️ **Infrastructure** — deploy and manage systems on GCP, DigitalOcean, and Linux VPS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Finance Expert (AI Training) at micro1
+
+📫 Reach me: sundaygift823@gmail.com | [LinkedIn](https://linkedin.com/in/sundaygift)
